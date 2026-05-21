@@ -1,0 +1,11 @@
+# Archivos generados por ventas.py
+ventas.csv
+ventas_por_producto.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
